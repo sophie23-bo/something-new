@@ -1,0 +1,5 @@
+time	level	action	src	dst	status	detail
+2025-08-10T10:03:17Z	INFO	backup	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt.bak	ok	created
+2025-08-10T10:12:44Z	INFO	restore	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt.bak	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt	ok	restored
+2025-08-10T10:13:17Z	INFO	delete	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt		cancelled	user declined
+2025-08-10T10:13:33Z	INFO	delete	\\?\C:\Users\namra\OneDrive\Desktop\done.rs\Securebackup\sample.txt		ok	deleted
